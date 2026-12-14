@@ -213,6 +213,12 @@ The complete documentation is available here:
 
 https://laravel-query-enrich.readthedocs.io/
 
+## Laravel Boost
+
+Query Enrich ships a [Laravel Boost skill](resources/boost/skills/laravel-query-enrich/SKILL.md) that teaches coding agents to replace handwritten SQL expressions with `QE` and Laravel's query builder.
+
+In a Laravel application that requires this package, run `php artisan boost:install`, enable skills for your coding agent, and select `sbamtr/laravel-query-enrich` when Boost lists third-party packages. If Boost is already configured with skills enabled, run `php artisan boost:update --discover` interactively to discover the package. See [Laravel Boost's third-party skill documentation](https://laravel.com/docs/13.x/boost#third-party-package-skills).
+
 ## License
 
 The MIT License (MIT). Please see the [License file](LICENSE) for more information.
