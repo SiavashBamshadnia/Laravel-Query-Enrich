@@ -39,6 +39,7 @@ nav:
           - second: QE/Date/second.md
           - subDate: QE/Date/subDate.md
           - time: QE/Date/time.md
+          - unix: QE/Date/unix.md
           - year: QE/Date/year.md
       - Numeric:
           - abs: QE/Numeric/abs.md
