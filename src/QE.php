@@ -31,6 +31,7 @@ use Illuminate\Database\Query\Builder as QueryBuilder;
  * @method static Date\Second                           second($parameter)                                                              Returns the seconds part of a time/datetime.
  * @method static Date\SubDate                          subDate($subject, $value, Date\Unit $interval = Date\Unit::DAY)                 Subtracts a time/date interval from a date and then returns the date.
  * @method static Date\Time                             time($parameter)                                                                Extracts the time part from a given time/datetime.
+ * @method static Date\Unix                             unix(mixed $parameter = null)                                                   Returns whole seconds since the Unix epoch.
  * @method static Date\Year                             year($parameter)                                                                Returns the week number for a given date/datetime.
  * @method static Numeric\Abs                           abs($parameter)                                                                 Returns the absolute value of a number.
  * @method static Numeric\Acos                          acos($parameter)                                                                Returns the arc cosine of a number.
@@ -121,6 +122,7 @@ class QE
         'second'      => 'sbamtr\LaravelQueryEnrich\Date\Second',
         'subDate'     => 'sbamtr\LaravelQueryEnrich\Date\SubDate',
         'time'        => 'sbamtr\LaravelQueryEnrich\Date\Time',
+        'unix'        => 'sbamtr\LaravelQueryEnrich\Date\Unix',
         'year'        => 'sbamtr\LaravelQueryEnrich\Date\Year',
 
         'abs'             => 'sbamtr\LaravelQueryEnrich\Numeric\Abs',
